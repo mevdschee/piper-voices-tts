@@ -4,6 +4,8 @@ An automated installation script for [Piper TTS](https://github.com/rhasspy/pipe
 
 **Optimized for local voice generation for telephone systems** - generates both standard WAV files and telephone-compatible μ-law encoded audio.
 
+Blog: https://www.tqdev.com/2026-piper-voices-tts-telephony/
+
 ## Features
 
 - **Local, offline text-to-speech** - no cloud services or API keys required
